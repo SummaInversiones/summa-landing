@@ -1,6 +1,6 @@
 import { Redis } from "@upstash/redis";
 
-// Permissive on purpose — parity with the legacy Summa route.
+// Permissive on purpose — parity with the legacy route.
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const json = (body: unknown, status = 200): Response =>
